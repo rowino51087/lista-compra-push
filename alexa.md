@@ -11,3 +11,6 @@ pasos para añadir alexa a mi app
     y devolveremos a alexa la respuestade esta funcion.
 
   4.0 creamos el archivo lib/alexa.ts donde gestionaremos todas las peticiones de alexa.  
+  git add .
+  git commit -m "algo"
+  git push
